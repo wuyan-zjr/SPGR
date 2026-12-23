@@ -1,0 +1,19 @@
+default: ./defaults/lj_default_128.yaml
+
+method: 'SI'
+
+repap:
+  enabled: true
+  speed_head: true
+  speed_weight: 0.3
+  force_head: true
+  force_weight: 0.3
+  c_base: 0.1
+  projection_layers: [1, 2, 3]
+
+train:
+  batch_size: 20
+  finetune: false
+  pretrain_ckpt: ""
+  finetune_vector_field: true
+  finetune_score_net: true
